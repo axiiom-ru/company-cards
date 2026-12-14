@@ -79,3 +79,7 @@ Pages включён: ветка `main`, путь `/`. URL: `https://axiiom-ru.g
 
 Открой через локальный сервер (например `python3 -m http.server`), потому что
 `fetch('data/companies.json')` не работает при открытии файла напрямую (`file://`).
+
+## Письма и шаблоны
+
+- Шаблоны писем и правила оформления: папка [`letters/`](letters/) (см. `letters/LETTER_FORMATTING_RULES.md`).

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Письмо ООО «Атмосфера» — оплата счёта (частично) за счёт средств Фонда «ТЕХНОЛОЖКА»</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600;700&family=Spectral:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #23374f;
+      --navy-deep: #1c2e42;
+      --ink: #21242a;
+      --muted: #5a6b7b;
+      --line: #c8bfae;
+      --line-soft: #ded6c6;
+      --paper: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #e9e6df; }
+    body {
+      font-family: "Spectral", Georgia, "Times New Roman", serif;
+      font-size: 11pt;
+      line-height: 1.4;
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 12mm auto;
+      padding: 10mm 14mm 12mm;
+      background-color: var(--paper);
+      box-shadow: 0 12px 40px rgba(35, 55, 79, 0.12);
+    }
+    .letterhead {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10mm;
+      margin-bottom: 2.5mm;
+    }
+    .lh-logo {
+      flex: 0 0 auto;
+      max-width: 56mm;
+    }
+    .lh-logo svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 16mm;
+    }
+    .lh-company {
+      flex: 1 1 auto;
+      text-align: right;
+      font-size: 8.5pt;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+    .lh-company .org {
+      font-family: "Cormorant", Georgia, serif;
+      font-weight: 600;
+      font-size: 11.5pt;
+      letter-spacing: 0.02em;
+      color: var(--navy);
+      margin-bottom: 1mm;
+    }
+    .lh-company a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .rule {
+      height: 1.5px;
+      background: var(--navy);
+      margin: 3mm 0 4mm;
+    }
+    .meta {
+      margin-bottom: 3.5mm;
+      font-size: 10.5pt;
+      text-align: right;
+    }
+    .meta p { margin: 1mm 0; }
+    .recipient {
+      margin: 0 0 3.5mm 0;
+    }
+    .recipient p { margin: 0.5mm 0; }
+    .recipient .label {
+      color: var(--muted);
+      font-size: 8.5pt;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-family: "Cormorant", Georgia, serif;
+      font-weight: 600;
+      font-size: 14pt;
+      line-height: 1.2;
+      color: var(--navy);
+      margin: 0 0 3.5mm 0;
+    }
+    .body-text p {
+      margin: 0 0 2.5mm 0;
+      text-align: justify;
+      hyphens: auto;
+    }
+    .body-text p.no-justify { text-align: left; hyphens: none; }
+    .requisites {
+      margin: 2mm 0 2.5mm 4mm;
+      padding-left: 0;
+      list-style: none;
+    }
+    .requisites li {
+      margin: 1mm 0;
+    }
+    .clause-title {
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .sign {
+      margin-top: 6mm;
+    }
+    .sign p { margin: 1.2mm 0; }
+    .sign .sig-line {
+      margin-top: 5mm;
+      display: flex;
+      align-items: baseline;
+      gap: 4mm;
+      flex-wrap: wrap;
+    }
+    .sig-blank {
+      display: inline-block;
+      min-width: 50mm;
+      border-bottom: 1px solid var(--ink);
+      height: 0;
+      vertical-align: baseline;
+    }
+    .mp { margin-top: 2.5mm; }
+    .footer-note {
+      margin-top: 5mm;
+      padding-top: 3mm;
+      border-top: 1px solid var(--line-soft);
+      font-size: 8.5pt;
+      line-height: 1.3;
+      color: var(--muted);
+    }
+
+    @media print {
+      html, body { background: #fff !important; }
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 8mm 12mm 10mm;
+        box-shadow: none;
+        background: #fff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      a[href]:after { content: ""; }
+    }
+    @page {
+      size: A4;
+      margin: 10mm 12mm;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="letterhead letterhead--text">
+      <div class="lh-company lh-company--full">
+        <div class="org">ООО «Атмосфера»</div>
+        <div>192029, г. Санкт-Петербург, ул. Профессора Качалова, д. 15А, лит. А</div>
+        <div>ИНН 7842216839, КПП 781101001</div>
+        <div><a href="https://arental.ru/">arental.ru</a> &nbsp;|&nbsp; <a href="mailto:hello@arental.ru">hello@arental.ru</a> &nbsp;|&nbsp; <a href="tel:+79119287478">+7&nbsp;911&nbsp;928-74-78</a></div>
+      </div>
+    </header>
+
+    <div class="rule" aria-hidden="true"></div>
+
+    <div class="meta">
+      <p><strong>Исх. №</strong> 1-10-12 от «10» декабря 2026 г.</p>
+    </div>
+
+    <div class="recipient">
+      <p class="label">Кому</p>
+      <p>Директору ФОНДА «ТЕХНОЛОЖКА»<br>Ерёмину Сергею Геннадьевичу</p>
+    </div>
+
+    <div class="body-text">
+      <p class="no-justify">Уважаемый Сергей Геннадьевич!</p>
+
+      <p>ООО «Атмосфера» (ИНН 7842216839, КПП 781101001) является покупателем по счёту на оплату № LK1946668 от 11.12.2026, выставленному ООО «Альфамобиль» (ИНН 7702390587) на сумму 67&nbsp;826,89&nbsp;руб. — лизинговый платёж по договору лизинга № 04325-СПБ-26-АМ-Л (Tenet T4).</p>
+
+      <p>Просим Вас за счёт средств ФОНДА «ТЕХНОЛОЖКА» осуществить платёж в счёт частичной оплаты указанного счёта в размере <strong>34&nbsp;000,00&nbsp;руб.</strong> на реквизиты ООО «Альфамобиль»:</p>
+
+      <ul class="requisites">
+        <li>Получатель: ООО «Альфамобиль», ИНН 7702390587, КПП 770201001</li>
+        <li>Банк получателя: АО «АЛЬФА-БАНК», БИК 044525593, к/с 30101810200000000593</li>
+        <li>Расчётный счёт: 40701810201600000111</li>
+      </ul>
+
+      <p class="no-justify"><span class="clause-title">Назначение платежа (указать обязательно):</span><br>
+      «Лизинговый платёж Tenet T4 по договору № 04325-СПБ-26-АМ-Л. Частичная оплата по счёту № LK1946668 от 11.12.2026 за ООО «Атмосфера» (ИНН 7842216839)».</p>
+
+      <p>ООО «Атмосфера» обязуется возместить ФОНДУ «ТЕХНОЛОЖКА» перечисленные денежные средства в полном объёме: возвратом на расчётный счёт Фонда либо зачётом в счёт имеющихся или будущих обязательств ООО «Атмосфера» перед Фондом по действующим договорам между сторонами — по письменному согласованию сторон.</p>
+
+      <p>Просим уведомить ООО «Атмосфера» об оплате и направить копию платёжного поручения (уведомление об оплате обязательно по условиям счёта).</p>
+
+      <p class="no-justify"><strong>Приложение:</strong> копия счёта на оплату № LK1946668 от 11.12.2026 — 1 л.</p>
+    </div>
+
+    <div class="sign">
+      <p>С уважением,</p>
+      <p>Директор ООО «Атмосфера»</p>
+      <div class="sig-line">
+        <span class="sig-blank" aria-hidden="true"></span>
+        <span>/</span>
+        <span class="sig-blank" aria-hidden="true" style="min-width:70mm;"></span>
+        <span>/</span>
+      </div>
+      <p class="mp">М.П.</p>
+    </div>
+
+    <div class="footer-note">
+      ООО «Атмосфера» • 192029, г. Санкт-Петербург, ул. Профессора Качалова, д. 15А, лит. А • ИНН 7842216839, КПП 781101001 • arental.ru • hello@arental.ru • +7 911 928-74-78
+    </div>
+  </div>
+</body>
+</html>
